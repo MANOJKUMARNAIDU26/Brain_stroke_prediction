@@ -150,3 +150,32 @@ Top contributing features:
 ---
 
 ## 📂 Project Structure
+
+├── dataset/
+├── notebooks/
+├── models/
+├── README.md
+└── brain_stroke_prediction.py
+
+---
+
+
+---
+
+## ▶️ How to Run the Project
+
+1. Clone the repository:  git clone https://github.com/your-username/brain-stroke-prediction.git
+2. Install dependencies:  pip install -r requirements.txt
+3. Run the script:   python brain_stroke_prediction.py
+
+## 📌 Conclusion
+
+This project demonstrates how machine learning can be applied in healthcare to predict stroke risk. While Random Forest performs well overall, improvements are needed for detecting minority stroke cases.
+
+---
+
+## 🙏 Acknowledgment
+- Kaggle for dataset
+- Scikit-learn documentation
+
+
